@@ -23,3 +23,10 @@ Issue#4: Crear entidad Jugador
 	4.3: Crear el repositorio
 
 
+Fin del Sprint:
+Se logro realizar la mayoria de los requerimientos, a excepción de lograr cambiar la base de datos, las entidades con sus atributos y sus respectivos repositorios se lograron crear en tiempo y forma correcta.
+
+algunas de las observaciones de este sprint podrian ser:
+*Mejorar las reuniones diarias 
+
+
