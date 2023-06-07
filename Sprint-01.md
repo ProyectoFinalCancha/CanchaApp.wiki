@@ -13,6 +13,8 @@
 * crear las primeras entidades del dominio con sus atributos y 
 * Mapear las entidades en la base de datos. 
 
+
+#### Planing Meetings:
 Este Sprint lo empezamos el dia 15 de mayo y se espera terminar el 29 del mismo mes. Nuestros scrum meetings van a ser martes y viernes.
 
 ## Requerimientos del Dominio que abarcaremos (ISSUES) : 
