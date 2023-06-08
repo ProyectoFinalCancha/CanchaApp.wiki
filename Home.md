@@ -1,1 +1,1 @@
-Welcome to the CanchaApp wiki!
+Bienvenido a la Wiki de Cancha Up! 
