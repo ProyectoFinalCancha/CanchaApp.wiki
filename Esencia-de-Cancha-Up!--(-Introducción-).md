@@ -1,8 +1,8 @@
 ## Integrantes: 
 
 * `Lautaro Avila`
-* `Valentín`
-* `Lucas`
+* `Valentín Sozzi`
+* `Luca Rivera`
 
 
 ## Descripción del proyecto 
