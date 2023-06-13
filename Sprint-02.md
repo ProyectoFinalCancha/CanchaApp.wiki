@@ -1,11 +1,11 @@
 ## Características
 
-* Fecha Desde: `5 de Mayo del 2023`
-* Fecha Hasta: ``
+* Fecha Desde: `29 de Mayo del 2023`
+* Fecha Hasta: `9 de Junio del 2023`
 
 
 ## Planing
-`5 de Mayo: ` __Inicio del Sprint__
+`29 de Mayo: ` __Inicio del Sprint__
 
 ## Objetivo: 
 
