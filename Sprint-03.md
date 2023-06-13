@@ -4,7 +4,7 @@
 * Fecha Hasta: `23 de Junio del 2023`
 
 ## Planing
-
+`12 de Junio: ` __Inicio del Sprint__
 
 ## Objetivo: 
 
