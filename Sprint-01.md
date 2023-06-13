@@ -1,7 +1,7 @@
 ## **Características**
 
 * Fecha Desde: `15 de Mayo del 2023 `
-* Fecha Hasta: `29 de Mayo del 2023`
+* Fecha Hasta: `26 de Mayo del 2023`
 
 ## Planning
 
