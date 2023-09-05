@@ -1,10 +1,10 @@
 ## Características
 
-* Fecha Desde: `Lunes 22 de Julio del 2023`
+* Fecha Desde: `21 de Julio del 2023`
 * Fecha Hasta: `4 de Agosto del 2023`
 
 ## Planing
-`28 de Julio: ` __Inicio del Sprint__
+`Lunes 22 de Julio: ` __Inicio del Sprint__
 
 ## Objetivo: 
 
