@@ -36,5 +36,5 @@ Sinceramente venimos muy bien grupalmente, y las metas que nos propusimos las he
 ## Retrospectiva
 
 Pudimos finalizar la conexión con la base de datos usando Postgres, generar los reportes, y mejorar el uso de la herramienta para gestionar versiones (Git) 
-
+Con respecto al FrontEnd, en un principio estamos analizando de usar el Framework AngularJs. Si no se llega a la efectividad con dicho Framework se optará por React. En primer instancia los dos parecen seguir la misma lógica de operación (Mandar peticiones HTTP, a través de un servicio creado, al Servidor Backend, y procesar dichas respuestas para determinado fin) 
 
